@@ -1,6 +1,5 @@
 # Task 03: Simulate Testbench — Simulated Digital Controller
 
-**VLSI Design Internship (Curriculum V2) | SWYNEX Technologies**
 
 ## 1. Overview
 This task builds on the synthesizable Verilog controller from Task 02 (`controller.v`) by implementing and running a **self-checking Verilog testbench** (`controller_tb.v`) in **Xilinx Vivado 2024.2 (XSim)**. The testbench automatically drives all 16 input combinations from `practice-data.csv` plus 2 synthetic edge cases and compares expected versus observed outputs.
